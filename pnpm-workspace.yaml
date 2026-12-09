@@ -34,7 +34,7 @@ catalogs:
   frameworks:
     "@nuxt/kit": 4.7.1
     "@nuxt/schema": 4.7.1
-    astro: 6.4.8
+    astro: 7.4.7
 
   lint:
     oxfmt: 0.57.0
