@@ -48,7 +48,7 @@ catalogs:
 
   types:
     "@types/node": 25.9.12
-    typescript: 6.0.3
+    typescript: 7.0.2
 
   runtime:
     "@rollup/pluginutils": 5.5.1
