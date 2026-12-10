@@ -47,7 +47,7 @@ catalogs:
     vitest-testdirs: 4.4.3
 
   types:
-    "@types/node": 25.9.12
+    "@types/node": 26.6.11
     typescript: 6.0.3
 
   runtime:
